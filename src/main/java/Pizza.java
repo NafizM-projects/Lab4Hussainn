@@ -1,6 +1,12 @@
-/**
- * Pizza class with fields, constructor, getters/setters.
+/** Project: Lab4
+ * Purpose Details: piza class
+ * Course: IST 242
+ * Author: Nafiz Hussain
+ * Date Developed: 3/27/2026
+ * Last Date Changed:3/31/2026
  */
+ //Pizza class with fields, constructor, getters/setters.
+
 public class Pizza {
     private String size;
     private String crust;

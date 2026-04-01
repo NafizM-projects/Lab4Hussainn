@@ -1,3 +1,12 @@
+/** Project: Lab4
+ * Purpose Details: recieve flat file capture
+ * Course: IST 242
+ * Author: Nafiz Hussain
+ * Date Developed: 3/27/2026
+ * Last Date Changed:3/31/2026
+ * Rev:
+
+ */
 import com.rabbitmq.client.*;
 
 public class RecvFlat {
